@@ -1,0 +1,9 @@
+# Environment variables (API Key safety)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Streamlit secrets
+.streamlit/secrets.toml
